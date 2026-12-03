@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-reporter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free-tier Baileys + Supabase + Gemini WhatsApp Daily Closing Reporter for New Pizza Hut & Live Cake",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check supabaseAuthState.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@supabase/supabase-js": "^2.49.1",
+    "@whiskeysockets/baileys": "^7.0.0",
+    "express": "^4.21.2",
+    "pino": "^9.6.0"
+  }
+}
